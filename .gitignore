@@ -1,0 +1,43 @@
+# Project-specific
+.bedjet_433mhz_id
+.bedjet_id
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# Go
+bin/
+*.exe
+*.exe~
+*.dll
+*.dylib
+*.test
+*.out
+vendor/
